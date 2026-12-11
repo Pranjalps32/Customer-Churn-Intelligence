@@ -1,0 +1,9 @@
+{
+    "Selected Model": "Logistic Regression",
+    "Selected Threshold": 0.61,
+    "Accuracy": 0.7672107877927609,
+    "Precision": 0.5479166666666667,
+    "Recall": 0.7032085561497327,
+    "F1 Score": 0.6159250585480094,
+    "ROC-AUC": 0.8425844118938748
+}

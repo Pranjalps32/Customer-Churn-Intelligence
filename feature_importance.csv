@@ -1,0 +1,46 @@
+Feature,Coefficient,Absolute Importance,Churn Impact
+numeric__tenure,-1.2137570733715524,1.2137570733715524,Associated with Lower Churn
+categorical__Contract_Two year,-0.8644944740066335,0.8644944740066335,Associated with Lower Churn
+categorical__Contract_Month-to-month,0.7394788802063786,0.7394788802063786,Associated with Higher Churn
+categorical__InternetService_Fiber optic,0.5928971838535397,0.5928971838535397,Associated with Higher Churn
+numeric__TotalCharges,0.5497303066875023,0.5497303066875023,Associated with Higher Churn
+categorical__InternetService_DSL,-0.5424696958596988,0.5424696958596988,Associated with Lower Churn
+numeric__MonthlyCharges,-0.40024432330707765,0.40024432330707765,Associated with Lower Churn
+categorical__MultipleLines_No,-0.2480239298922464,0.2480239298922464,Associated with Lower Churn
+categorical__PaperlessBilling_No,-0.2267578154583972,0.2267578154583972,Associated with Lower Churn
+categorical__InternetService_No,-0.2225152625284309,0.2225152625284309,Associated with Lower Churn
+categorical__OnlineSecurity_No internet service,-0.2225152625284309,0.2225152625284309,Associated with Lower Churn
+categorical__DeviceProtection_No internet service,-0.2225152625284309,0.2225152625284309,Associated with Lower Churn
+categorical__StreamingTV_No internet service,-0.2225152625284309,0.2225152625284309,Associated with Lower Churn
+categorical__OnlineBackup_No internet service,-0.2225152625284309,0.2225152625284309,Associated with Lower Churn
+categorical__TechSupport_No internet service,-0.2225152625284309,0.2225152625284309,Associated with Lower Churn
+categorical__StreamingMovies_No internet service,-0.2225152625284309,0.2225152625284309,Associated with Lower Churn
+categorical__StreamingTV_Yes,0.22240988188444968,0.22240988188444968,Associated with Higher Churn
+categorical__PaymentMethod_Electronic check,0.21729023133598435,0.21729023133598435,Associated with Higher Churn
+categorical__Dependents_Yes,-0.1972189056377648,0.1972189056377648,Associated with Lower Churn
+categorical__StreamingMovies_Yes,0.19460825777378737,0.19460825777378737,Associated with Higher Churn
+categorical__OnlineSecurity_No,0.1916037752902785,0.1916037752902785,Associated with Higher Churn
+categorical__PaymentMethod_Bank transfer (automatic),-0.17346650915410675,0.17346650915410675,Associated with Lower Churn
+categorical__StreamingTV_No,-0.17198239389061182,0.17198239389061182,Associated with Lower Churn
+categorical__TechSupport_No,0.16730521997812783,0.16730521997812783,Associated with Higher Churn
+categorical__PhoneService_Yes,-0.15700516679073856,0.15700516679073856,Associated with Lower Churn
+categorical__PaymentMethod_Credit card (automatic),-0.14892210719485258,0.14892210719485258,Associated with Lower Churn
+categorical__StreamingMovies_No,-0.14418076977995153,0.14418076977995153,Associated with Lower Churn
+categorical__OnlineSecurity_Yes,-0.14117628729643272,0.14117628729643272,Associated with Lower Churn
+categorical__TechSupport_Yes,-0.1168777319842941,0.1168777319842941,Associated with Lower Churn
+categorical__gender_Male,-0.1107136862519318,0.1107136862519318,Associated with Lower Churn
+categorical__Partner_Yes,-0.09955968977703916,0.09955968977703916,Associated with Lower Churn
+categorical__MultipleLines_Yes,0.09101876310150836,0.09101876310150836,Associated with Higher Churn
+categorical__Partner_No,-0.0725280847575513,0.0725280847575513,Associated with Lower Churn
+categorical__OnlineBackup_No,0.06886205072010235,0.06886205072010235,Associated with Higher Churn
+categorical__PaymentMethod_Mailed check,-0.06698938952161991,0.06698938952161991,Associated with Lower Churn
+numeric__SeniorCitizen,0.06142492915108317,0.06142492915108317,Associated with Higher Churn
+categorical__gender_Female,-0.06137408828264926,0.06137408828264926,Associated with Lower Churn
+categorical__PaperlessBilling_Yes,0.0546700409238102,0.0546700409238102,Associated with Higher Churn
+categorical__Contract_One year,-0.047072180734326716,0.047072180734326716,Associated with Lower Churn
+categorical__DeviceProtection_Yes,0.032407526786479096,0.032407526786479096,Associated with Higher Churn
+categorical__Dependents_No,0.025131131103174387,0.025131131103174387,Associated with Higher Churn
+categorical__OnlineBackup_Yes,-0.018434562726255373,0.018434562726255373,Associated with Lower Churn
+categorical__DeviceProtection_No,0.018019961207363343,0.018019961207363343,Associated with Higher Churn
+categorical__PhoneService_No,-0.015082607743852174,0.015082607743852174,Associated with Lower Churn
+categorical__MultipleLines_No phone service,-0.015082607743852174,0.015082607743852174,Associated with Lower Churn
